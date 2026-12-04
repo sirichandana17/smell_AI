@@ -1,0 +1,63 @@
+{
+  "coffee": {
+    "name": "Coffee",
+    "molecules": {
+      "Furfural": "O=Cc1ccco1",
+      "Guaiacol": "COc1ccccc1O",
+      "Vanillin": "COc1cc(C=O)ccc1O",
+      "Furfuryl alcohol": "OCC1=CC=CO1",
+      "2,3-Butanedione": "CC(=O)C(=O)C"
+    },
+    "descriptors": ["caramellic", "nutty", "roasted", "phenolic", "coffee"]
+  },
+  "vanilla": {
+    "name": "Vanilla Candle",
+    "molecules": {
+      "Vanillin": "COc1cc(C=O)ccc1O",
+      "Ethyl vanillin": "CCOc1cc(C=O)ccc1O",
+      "Vanillyl alcohol": "COc1cc(CO)ccc1O",
+      "Anisaldehyde": "COc1ccc(C=O)cc1"
+    },
+    "descriptors": ["vanilla", "sweet", "creamy", "powdery"]
+  },
+  "mint": {
+    "name": "Mint",
+    "molecules": {
+      "Menthol": "CC(C)C1CCC(C)CC1O",
+      "Menthone": "CC(C)C1CCC(C)C(=O)C1",
+      "Eucalyptol": "CC12CCC(CC1)C(C)(C)O2",
+      "Menthyl acetate": "CC(=O)OC1CCC(C)CC1"
+    },
+    "descriptors": ["mint", "cooling", "herbal", "camphoreous", "pine"]
+  },
+  "lemon": {
+    "name": "Lemon",
+    "molecules": {
+      "Limonene": "CC1=CCC(CC1)C(=C)C",
+      "Citral": "CC(C)=CCCC(C)=CC=O",
+      "Linalool": "C=CC(C)(O)CCC=C(C)C",
+      "Geraniol": "CC(C)=CCCC(C)=CCO"
+    },
+    "descriptors": ["citrus", "lemon", "fresh", "zesty", "fruity"]
+  },
+  "banana": {
+    "name": "Banana",
+    "molecules": {
+      "Isoamyl acetate": "CC(=O)OCCC(C)C",
+      "Isoamyl alcohol": "CC(C)CCO",
+      "Butyl acetate": "CCCCOC(=O)C",
+      "Ethyl butyrate": "CCCC(=O)OCC"
+    },
+    "descriptors": ["banana", "fruity", "sweet", "tropical"]
+  },
+  "wood_smoke": {
+    "name": "Wood Smoke",
+    "molecules": {
+      "Guaiacol": "COc1ccccc1O",
+      "Phenol": "Oc1ccccc1",
+      "Cresol": "Cc1ccccc1O",
+      "Syringol": "COc1cc(CO)cc(OC)c1O"
+    },
+    "descriptors": ["smoky", "woody", "phenolic", "burnt", "earthy"]
+  }
+}
