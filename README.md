@@ -323,6 +323,6 @@ For a selected sample such as Vanilla:
 
 ---
 
-⭐ If you find this project interesting, consider giving the repository a star!
+⭐ If you find this project interesting, consider giving the repository a star
 
 **AI Smell Detector — Exploring the intersection of molecular machine learning and artificial olfaction.**
